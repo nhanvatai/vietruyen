@@ -2,7 +2,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 // FIX: Import PlotOutline from the central types file.
 import type { PlotOutline } from "../types";
 
-const API_KEY = process.env.API_KEY;
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 if (!API_KEY) {
   throw new Error("API_KEY environment variable is not set");
